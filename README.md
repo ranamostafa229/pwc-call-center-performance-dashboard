@@ -1,4 +1,6 @@
-<img width="1863" height="675" alt="agent-analysis" src="https://github.com/user-attachments/assets/263fd2a0-52f6-484d-9af2-6b1dd2707108" /># PWC Call Center Performance Dashboard (Excel)
+# PWC Call Center Performance Dashboard (Excel)
+<img width="1858" height="640" alt="Screenshot (1503)" src="https://github.com/user-attachments/assets/94f16bc5-af06-42ed-a5c1-d6aa2e3b36ac" />
+
 
 ## Overview
 An interactive Excel workbook analyzing Q1 call center performance across **5,000** calls, organized into four views: **Homepage**, **Overview**, **Calls Analysis**, and **Agents Analysis**, with interactive slicers and a **Clear Filters** button.
@@ -8,11 +10,6 @@ An interactive Excel workbook analyzing Q1 call center performance across **5,00
 <img width="1866" height="729" alt="call-analysis" src="https://github.com/user-attachments/assets/812b76e4-1d27-4372-9f2e-d4836847452c" />
 <img width="1863" height="675" alt="agent-analysis" src="https://github.com/user-attachments/assets/787493b7-5bdd-4318-affe-2c95374d2dfd" />
 
-
-
-![Overview](images/overview.png)
-![Calls Analysis](images/calls-analysis.png)
-![Agents Analysis](images/agents-analysis.png)
 
 ## Key Metrics & Insights
 * **Call Volume & Answer Rate:** **4,054** answered calls (**81%**) out of **5,000** total calls, with **946** unanswered calls (**19%**) and a **90%** resolution rate.
