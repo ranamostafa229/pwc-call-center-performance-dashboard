@@ -1,9 +1,15 @@
-# PWC Call Center Performance Dashboard (Excel)
+<img width="1863" height="675" alt="agent-analysis" src="https://github.com/user-attachments/assets/263fd2a0-52f6-484d-9af2-6b1dd2707108" /># PWC Call Center Performance Dashboard (Excel)
 
 ## Overview
 An interactive Excel workbook analyzing Q1 call center performance across **5,000** calls, organized into four views: **Homepage**, **Overview**, **Calls Analysis**, and **Agents Analysis**, with interactive slicers and a **Clear Filters** button.
 
 ## Dashboard Preview
+<img width="1868" height="685" alt="overview" src="https://github.com/user-attachments/assets/6f9187a3-9534-4bc1-b0cf-9ca6ffe2119e" />
+<img width="1866" height="729" alt="call-analysis" src="https://github.com/user-attachments/assets/812b76e4-1d27-4372-9f2e-d4836847452c" />
+<img width="1863" height="675" alt="agent-analysis" src="https://github.com/user-attachments/assets/787493b7-5bdd-4318-affe-2c95374d2dfd" />
+
+
+
 ![Overview](images/overview.png)
 ![Calls Analysis](images/calls-analysis.png)
 ![Agents Analysis](images/agents-analysis.png)
